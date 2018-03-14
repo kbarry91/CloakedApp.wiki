@@ -1,0 +1,1 @@
+As this project was created initially for learning purposes we decided to build this app using Android Studio. This meant taking on the challenge of learning and self teaching a whole new platform from the ground up in a very limited time frame.
