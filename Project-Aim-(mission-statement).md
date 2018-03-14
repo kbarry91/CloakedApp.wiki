@@ -1,0 +1,1 @@
+The main aim of this project is to create an application that provides as much security and privacy as possible when sending sensitive data.
