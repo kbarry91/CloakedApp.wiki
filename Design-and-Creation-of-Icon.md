@@ -1,1 +1,2 @@
-Design and Creation of Icon
+# Original Idea
+A Object represent a mail or message item combined with a padlock 
