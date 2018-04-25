@@ -12,6 +12,7 @@
 
 [[Features Of Program]]
 
+# Guides
 [[Developer Guide]]
 
 [[Using App (User Guide)]]
