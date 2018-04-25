@@ -30,4 +30,4 @@
 
 [[Video Demo]]
 
-[[Recommendations and Future Developement]]
+[[Recommendations and Future Development]]
