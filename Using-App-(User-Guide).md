@@ -1,6 +1,3 @@
-# Running the App
-
-
 # Using the App
 
 **Once the application is either running on an Emulator or an Android Device:**
