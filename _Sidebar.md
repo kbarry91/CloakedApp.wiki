@@ -20,9 +20,7 @@
 # Cloaked in Depth
 [[Design User Interface and Creation of Icon]]
 
-[[Remote test]]
-
-[[Sample rate]]
+[[Development Phase Implementation]]
 
 # Other
 
