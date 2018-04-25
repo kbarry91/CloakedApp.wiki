@@ -22,8 +22,8 @@
 
 [[Development Phase Implementation]]
 
-# Other
+# Review
 
-[[Analysis and diagnostics]]
+[[Conclusion]]
 
 [[Troubleshooting]]
