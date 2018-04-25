@@ -8,7 +8,7 @@
 [[System Requirements]]
 
 # Design
-[[Technologies Used & Why]]
+[[Technologies Used and Why]]
 
 [[Features Of Program]]
 
