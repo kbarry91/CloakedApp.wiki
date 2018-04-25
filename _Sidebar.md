@@ -12,6 +12,8 @@
 
 [[Features Of Program]]
 
+[[Planning Phase]]
+
 # Guides
 [[Developer Guide]]
 
