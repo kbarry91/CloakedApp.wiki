@@ -7,7 +7,7 @@
 
 [[System Requirements]]
 
-# Test design
+# Design
 [[Interfaces]]
 
 [[XML specification]]
