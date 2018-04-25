@@ -27,7 +27,7 @@
 * A message list view for the chosen contact is dynamically populated and brought to view.
 * All messages are encrypted and not readable
 * Sent Messages appear to the right and are timestamped. 
-* Received messages appear to the left with timestamp and user icon.
+* Received messages appear to the left with contact number,timestamp and user icon.
 * On loading the message page, Cloaked checks to see if the contact has received a new key request.
 * If a key request is found it is decrypted and a pop up dialog will show to accept/refuse the new key.
 * Clicking on a message pops a message with a decrypt option, Entering the valid key shows the original decrypted message that disappears as soon as the user clicks "OK".
