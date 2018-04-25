@@ -3,7 +3,7 @@
 
 [[Project Aim (mission statement)]]
 
-[[Features]]
+[[Android]]
 
 [[Examples]]
 
