@@ -5,7 +5,7 @@
 
 [[Android]]
 
-[[Examples]]
+[[System Requirements]]
 
 # Test design
 [[Interfaces]]
