@@ -10,7 +10,7 @@
 # Design
 [[Technologies Used & Why]]
 
-[[XML specification]]
+[[Features Of Program]]
 
 [[Test_create tool]]
 
