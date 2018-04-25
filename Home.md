@@ -4,4 +4,4 @@
 
 
 
-           Welcome to the CloakedApp wiki! Please navigate the SideBar to view topics we discussed.
+      Welcome to the CloakedApp wiki! Please navigate the SideBar to view topics we discussed.
