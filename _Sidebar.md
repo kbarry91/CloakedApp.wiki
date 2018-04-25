@@ -1,7 +1,7 @@
 # Overview
 [[Introduction]]
 
-[[Browser benefits]]
+[[Project Aim (mission statement)]]
 
 [[Features]]
 
