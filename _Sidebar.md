@@ -8,7 +8,7 @@
 [[System Requirements]]
 
 # Design
-[[Interfaces]]
+[[Technologies Used & Why]]
 
 [[XML specification]]
 
