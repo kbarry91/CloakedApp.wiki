@@ -12,9 +12,9 @@
 
 [[Features Of Program]]
 
-[[Test_create tool]]
+[[Developer Guide]]
 
-[[Pooling tests]]
+[[Using App (User Guide)]]
 
 # Running a test
 [[Local test]]
