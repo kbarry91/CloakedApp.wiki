@@ -18,7 +18,7 @@
 [[Using App (User Guide)]]
 
 # Cloaked in Depth
-[[Local test]]
+[[Design User Interface and Creation of Icon]]
 
 [[Remote test]]
 
