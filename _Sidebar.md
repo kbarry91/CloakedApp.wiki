@@ -30,4 +30,6 @@
 
 [[Video Demo]]
 
+[[Limitations and known bugs]]
+
 [[Recommendations and Future Development]]
