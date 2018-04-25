@@ -22,4 +22,8 @@ A major topic of conversation among students in our Course and a fear we all had
 # Final Words
 To sum it up we really enjoyed this challenge. We have learnt various skills that we can carry with us in our future careers. Cloaked will be available on the Google play store mid summer 18' be sure to give it a review.
 
+<p align="center">
+  <img src="https://i.imgur.com/3KkVkQ6.png" title="source: imgur.com" height =250/>
+</p>
+
 
