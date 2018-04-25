@@ -22,7 +22,7 @@
 # Cloaked in Depth
 [[Design User Interface and Creation of Icon]]
 
-[[Development Phase Implementation]]
+[[Cloaked Functionality and Error Handling]]
 
 # Closure
 
