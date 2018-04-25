@@ -1,5 +1,5 @@
 # Importance of Colors
-As explained in[Smashing Magazine](https://www.smashingmagazine.com/2017/01/underestimated-power-color-mobile-app-design/)
+As explained in [Smashing Magazine](https://www.smashingmagazine.com/2017/01/underestimated-power-color-mobile-app-design/)
 > Color is arguably the second most important aspect of your app, after functionality. The human to computer interaction is heavily based on interacting with graphical UI elements, and color plays a critical role in this interaction. It helps users see and interpret your app’s content, interact with the correct elements, and understand actions. Every app has a color scheme, and it uses the primary colors for its main areas.
 
 > When designing a new app, it’s often difficult to decide on a color scheme that works well, as there are an infinite number of possible color combinations out there. In this article, we’ll go over the most important points related to color in apps. We’ll cover traditional color scheme patterns (monochrome, analogous, complementary), custom color combinations that aren’t based strictly on any one pattern, and we’ll also learn how to choose colors and contrasts for your app that support usability.
