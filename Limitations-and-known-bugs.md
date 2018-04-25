@@ -1,1 +1,9 @@
-gn
+As with every project completed within a short time frame Cloaked is not without its limitations. Throughout the development process some bugs and issues came to light that we recorded and in the "errors" log. Any Severe issues that effected the running of the application have been corrected and only low risk bugs remain. 
+
+* **Messages Limited to default size** : Messages longer than default size cannot be sent.
+
+* **Country to Country Communication** : Cloaked has been adapted to adapt any phone number and works worldwide. When a contact is added the GPS locates the country the phone is in and automatically adds the area code eg(085xxxxxxx is converted to +35385xxxxxxx). Although this works for every Country Globally an issue may occur with 2 users communicating from different Countries. 
+
+* **Deleting Messages** : As Cloaked does not store any user information, to delete a message it must be deleted from the users default messaging app. This is a widely discussed issue with Android and the only solution is to set Cloaked as the default messaging app. 
+
+* **Usability For users with disabilities** : During our presentation one of the Panel members stated that the app UI "was not functional for users with Parkinson's ". Cloaked uses the Android Keyboard that has a built in speech to text function that allows speech input. After extensive research we have not been able to find a feasible solution to solve this nor any messaging application of this type on the market that does anything more. Facebook, Whatsapp , Snapchat etc seem to be generating millions with out solving this problem but we are open to any suggestions.
