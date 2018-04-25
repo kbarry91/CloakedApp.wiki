@@ -22,8 +22,10 @@
 
 [[Development Phase Implementation]]
 
-# Review
+# Closure
 
 [[Conclusion]]
 
-[[Troubleshooting]]
+[[UML]]
+
+[[Video Demo]]
