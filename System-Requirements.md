@@ -31,6 +31,6 @@ To access all features of this application, you can download the APK we built vi
 
 Download the file, and drag and drop it onto your Android Mobile Device.
 
-APK:
+APK: [CLICK HERE TO GET CLOAKED](https://github.com/kbarry91/CloakedApp/raw/master/Cloaked.apk)
 
 This will allow you to use the application how it was intended to use. For example, you can use the messaging service, along with creating & deleting contacts.
