@@ -13,5 +13,6 @@ To complete this project, we were required to document our progress via using Gi
 <p align="center">
   <img src="https://i.imgur.com/3KkVkQ6.png" title="source: imgur.com" height =250/>
 </p>
+
 # THINK PRIVACY, THINK CLOAKED
 Please see the other sections in this wiki for further information.
