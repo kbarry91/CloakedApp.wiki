@@ -63,3 +63,7 @@ When the user selects the Decrypt option, the user will be shown a layout box in
 If the correct key is entered, and Ok is clicked, the user will be displayed another window with the decrypted message. The user can then click the 'Ok' message, the message will disappear.
 
 <img src="https://i.imgur.com/ax0ul3x.png" title="source: imgur.com" height =350/>
+
+
+
+*_Please note, the UI may change overtime but the functionality will remain the same unless stated otherwise._
