@@ -5,7 +5,7 @@ The requirements to run this application is either run it via an Android Mobile 
 We decided to make this application available to a wide number of android devices, which made is backwards compatible. The reason we done this, was to allow most users to access the application. This was done by editing a file within the application itself, called 'app', which is part of the gradle build within Android Studio. We also had to monitor our design constantly to ensure we did not use libraries that effected the running of the program on lower APIs.
 
 # Emulator
-If you decide to run this on an emulator on your desktop, you must install Android Studio. Android Studio allows you to create an emulator, to do this:
+If you decide to run this on an emulator on your desktop, you must install Android Studio.See our [Developer Guide](https://github.com/kbarry91/CloakedApp/wiki/Developer-Guide) for full instrucions. Android Studio allows you to create an emulator, to do this:
 
 Open an Android Studio project and click "**Run**", when the Dialogue box appears, click "**Create New Virtual Device**".
 
