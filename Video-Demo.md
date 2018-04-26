@@ -1,3 +1,6 @@
+
+*_Please note, the UI may change overtime but the functionality will remain the same unless stated otherwise._
+
 # Your point of View
 
 Below is a link to a video demonstrating you, as a user, and your point of view.
