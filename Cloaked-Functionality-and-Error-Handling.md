@@ -7,7 +7,7 @@
 * Must be a valid email and password when logging in
 
 # Contacts Page
-* Displays contacts which are stored in SQLite
+* Displays contacts which are stored locally in SQLite
 * Contacts with Red background do not have a key set
 * Contacts with Green background have a key set
 * Can add & delete contact
@@ -19,8 +19,8 @@
 * Contact page contains a drawer view
 * Automatically adds the country code when the mobile number is added to the database
 * Toast notifications for every user action
-* Sends message to contact when a contact is added
-* Can reset key for each contact
+* Sends message to contact t invite them to **Cloaked** when a contact is added(this will change to app store link).
+* Can reset key for each contact.
 
 # Message Page
 * The page header contains the Contacts name.
@@ -34,6 +34,7 @@
 * A message cannot be sent if a Cloaked key is not set, if the user tries a pop up option will allow a new key to be set.
 * The footer contains a text area and send button.
 * Sending a encrypted cloaked message is as simple as entering a message ,click send and enter a key.
+* Broadcast Receivers allow toast notifications to be displayed with delivery report
 
 # Cloaked Key
 * No messages can be sent until set.
