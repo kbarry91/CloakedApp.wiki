@@ -1,7 +1,7 @@
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
 
 # Downloading Android Studio
-Firstly You must download The Android Studio click [download](https://developer.android.com/studio/index.html).
+Firstly You must download The Android Studio IDE click [download](https://developer.android.com/studio/index.html).
 Next Launch the .exe file and follow the instructions
 
 # Open The Project in Android Studio
