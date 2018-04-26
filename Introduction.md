@@ -16,3 +16,6 @@ To complete this project, we were required to document our progress via using Gi
 
 # THINK PRIVACY, THINK CLOAKED
 Please see the other sections in this wiki for further information.
+
+# Quick Start
+To download the Cloaked APK for android simply [CLICK HERE TO GET CLOAKED](https://github.com/kbarry91/CloakedApp/raw/master/Cloaked.apk)
