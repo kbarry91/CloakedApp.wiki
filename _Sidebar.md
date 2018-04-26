@@ -14,6 +14,8 @@
 
 [[Planning Phase]]
 
+[[UI Development]]
+
 # Guides
 [[Developer Guide]]
 
