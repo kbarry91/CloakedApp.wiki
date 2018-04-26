@@ -2,7 +2,7 @@
 The requirements to run this application is either run it via an Android Mobile Device with an [API level higher than 4.1 and an SDK version between 16 and 26](https://developer.android.com/about/versions/android-4.1.html), or run it on an Android emulator on your desktop.
 
 # SDK & API Version
-We decided to make this application available to a wide number of android devices, which made is backwards compatible. The reason we done this, was to allow most users to access the application. This was done by editing a file within the application itself, called 'app', which is part of the gradle build within Android Studio.
+We decided to make this application available to a wide number of android devices, which made is backwards compatible. The reason we done this, was to allow most users to access the application. This was done by editing a file within the application itself, called 'app', which is part of the gradle build within Android Studio. We also had to monitor our design constantly to ensure we did not use libraries that effected the running of the program on lower APIs.
 
 # Emulator
 If you decide to run this on an emulator on your desktop, you must install Android Studio. Android Studio allows you to create an emulator, to do this:
