@@ -10,11 +10,11 @@
 # Design
 [[Technologies Used and Why]]
 
-[[Features Of Program]]
-
 [[Planning Phase]]
 
 [[UI Development]]
+
+[[Features Of Program]]
 
 # Guides
 [[Developer Guide]]
